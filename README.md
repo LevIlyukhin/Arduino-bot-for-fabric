@@ -66,3 +66,4 @@ Arduino bot wiht radio control
 
 
 ## Результат:
+![Результат](3.jpg )
